@@ -16,7 +16,6 @@ app.get("/posts", async (req, res) => {
     }
 });
 
-
 app.post("/posts", async (req, res) => {
     try {
         const { titulo, img, descripcion } = req.body;
